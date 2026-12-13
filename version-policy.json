@@ -1,12 +1,20 @@
 {
-  "size": 189945198,
-  "downloadUrl": "https://github.com/ifoundu-tw/ynas-releases/releases/download/v0.1.64/ynas-0.1.64-windows-portable.zip",
+  "size": 189927042,
+  "downloadUrl": "https://github.com/ifoundu-tw/ynas-releases/releases/download/v0.1.65/ynas-0.1.65-windows-portable.zip",
   "protocolVersion": 1,
-  "version": "0.1.64",
-  "publishedAt": "2026-11-12T18:55:10.9586221+00:00",
-  "sha256": "c8d1abb579f65f9fcdc88a5ac9c6cc6b21b89cba5129f73af241c76adc91a445",
+  "version": "0.1.65",
+  "publishedAt": "2026-12-13T18:25:57.1488658+00:00",
+  "sha256": "d7cd51c6ad8063df5fbc1df0f0f49b7b2f2afb732de258afb1b28e55b2a5805a",
   "minSupportedVersion": "0.1.0",
   "schemaVersion": 1,
-  "releaseNotesUrl": "https://github.com/ifoundu-tw/ynas-releases/releases/tag/v0.1.64",
-  "signature": "61rsaOfsTUry7K+dnJjBAZz2YFBRa8xMv8sefRhqPO8RhF4xb76adH7Nahui8uOh685/wdoPRgDv8vaWJC+6Ag=="
+  "releaseNotesUrl": "https://github.com/ifoundu-tw/ynas-releases/releases/tag/v0.1.65",
+  "signature": "+qesHRmsLI8lq5Exb+FPs9QxYyqEJFsIBoOZ5suAZJDEcv7cBCbpW4W+hWC0BbnqBT0mhbN7JA2rBrBnh8dCBg==",
+  "delta": {
+    "from": "0.1.64",
+    "hot": false,
+    "size": 275995,
+    "sha256": "8b98f9dee111dbec3cbf39f9e068e0ded72c06bfacac375d597e3b9bbca8acb1",
+    "downloadUrl": "https://github.com/ifoundu-tw/ynas-releases/releases/download/v0.1.65/ynas-0.1.64-to-0.1.65.delta.gz",
+    "signature": "xjt0v4Wv8JB6CpzqthHpj2tKwmQqvvGMp8rycByZSzii6yY0i18OigVWTIUxAvg0y6UnnzRaPbUlot5d3Mc0Ag=="
+  }
 }
